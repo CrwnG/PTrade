@@ -1,0 +1,9 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+pandas>=2.1.0
+py-clob-client>=0.20.0
+websocket-client>=1.6.0
+ccxt>=4.0.0
+pycoingecko>=3.1.0
+dune-client>=1.0.0
+beautifulsoup4>=4.12.0

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+.env
+
+# Data (user's personal portfolio)
+data/trades.json
+
+# Claude temp files
+.claude/
+tmpclaude-*
+nul
+scan_output.txt
+quick_test.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
